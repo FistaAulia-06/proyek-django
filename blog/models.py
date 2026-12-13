@@ -16,5 +16,7 @@ class Post(models.Model):
 
     def __str__(self):
         return self.title
+feature/modul-8-styling-form
     
+main
 # Model Post untuk blog
