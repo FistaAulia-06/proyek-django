@@ -1,0 +1,22 @@
+{% extends 'blog/base.html' %}
+
+{% block content %}
+<h1>Blog Saya</h1>
+
+{% for post in posts %}
+<article class="post">
+    <h2>
+        <a href="{% url 'post_detail' pk=post.pk %}">
+            {{ post.title }}
+        </a>
+    </h2>
+    <p>Published: {{ post.published_date }}</p>
+    <p>{{ post.text|linebreaksbr }}</p>
+</article>
+{% empty %}
+<p>Belum ada postingan.</p>
+{% endfor %}
+
+{% endblock %}
+
+

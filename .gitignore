@@ -1,33 +1,8 @@
-# Python
-*.py[cod]
-*$py.class
-*.so
-.Python
-__pycache__/
-*.pyc
-
-# Virtual Environment
 myenv/
 venv/
-ENV/
-env/
-.venv
-
-# Django
-*.log
+.venv/
+__pycache__/
+*.py[cod]
 db.sqlite3
-db.sqlite3-journal
-/media
-/staticfiles
-/static
-
-# Environment variables
 .env
-.env.local
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
+staticfiles/
