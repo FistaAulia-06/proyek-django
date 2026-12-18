@@ -1,0 +1,18 @@
+{% extends "blog/base.html" %}
+
+{% block content %}
+    {% if form.errors %}
+        <p>Username atau password salah. Silakan coba lagi.</p>
+    {% endif %}
+
+    <h2>Please login:</h2>
+
+    <form method="POST" action="{% url 'login' %}">
+        {% csrf_token %}
+        {{ form.as_p }}
+
+        <button type="submit" class="btn btn-secondary">
+            Login
+        </button>
+    </form>
+{% endblock %}

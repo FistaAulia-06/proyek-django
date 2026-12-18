@@ -2,8 +2,21 @@
 
 {% block content %}
     <h2>New post</h2>
+<<<<<<< HEAD
     <form method="POST" class="post-form">{% csrf_token %}
         {{ form.as_p }}
         <button type="submit" class="save btn btn-secondary">Save</button>
     </form>
 {% endblock %}
+=======
+
+    <form method="POST" class="post-form">
+        {% csrf_token %}
+        {{ form.as_p }}
+
+        <button type="submit" class="save btn btn-secondary">
+            Save
+        </button>
+    </form>
+{% endblock %}
+>>>>>>> ee9ed12 (Menyelesaikan Bab 9 Django)
